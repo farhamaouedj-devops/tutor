@@ -1,0 +1,8 @@
+# Supabase Configuration
+# Trouvez ces valeurs dans: Supabase Dashboard > Settings > API
+
+# URL de votre projet Supabase (exemple: https://xyzcompany.supabase.co)
+VITE_SUPABASE_URL=your_supabase_project_url
+
+# Clé publique Supabase (anon/public key - elle est sûre à exposer côté client)
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
